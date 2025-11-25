@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BrightWave Cleaning — Professional Cleaning Services</title>
+  <meta name="description" content="BrightWave Cleaning — Reliable residential & commercial cleaning. Book deep cleans, regular maintenance, move-in/move-out and more. Free estimates." />
+  <meta name="theme-color" content="#0b6b4f"/>
+
+  <!-- Structured data for SEO (Local Business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "BrightWave Cleaning",
+    "url": "https://yourusername.github.io",
+    "logo": "https://yourusername.github.io/assets/logo.png",
+    "telephone": "+91-XXXXXXXXXX",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Your street address",
+      "addressLocality": "Your city",
+      "addressRegion": "State",
+      "postalCode": "PIN"
+    },
+    "description": "Reliable residential & commercial cleaning services: deep clean, regular cleaning, move-in / move-out cleaning, carpets, upholstery and sanitization.",
+    "openingHours": "Mo,Tu,We,Th,Fr 08:00-18:00"
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#f7f8f6;
+      --card:#ffffff;
+      --accent:#0b6b4f; /* primary brand color */
+      --accent-2:#13a883;
+      --muted:#6b7280;
+      --radius:14px;
+      --maxw:1100px;
+      --gap:1.25rem;
+      --shadow: 0 6px 22px rgba(10,10,12,0.06);
+      font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, var(--bg), #eef6f2);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 18px;
+      display:flex;
+      justify-content:center;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:var(--gap);
+      margin-bottom:26px;
+    }
+    .brand{
+      display:flex;
+      gap:.85rem;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      border-radius:12px;
+      display:grid;
+      place-items:center;
+      color:white;
+      font-weight:700;
+      box-shadow: var(--shadow);
+      flex:0 0 56px;
+    }
+    nav{display:flex; gap:16px; align-items:center;}
+    nav a{
+      text-decoration:none;
+      color:var(--muted);
+      font-weight:600;
+      padding:8px 12px;
+      border-radius:10px;
+    }
+    nav a.cta{
+      background:var(--accent);
+      color:white;
+      box-shadow: 0 6px 18px rgba(11,107,79,0.16);
+    }
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 400px;
+      gap:28px;
+      align-items:center;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+    .h1{
+      font-size:clamp(20px,3.1vw,34px);
+      margin:0 0 12px 0;
+      line-height:1.05;
+    }
+    .lead{color:var(--muted); margin:0 0 18px 0;}
+    .kpis{display:flex; gap:12px; margin-top:12px;}
+    .kpi{background:#f2fbf8;padding:10px 12px;border-radius:10px;color:var(--accent-2);font-weight:700}
+    .actions{display:flex; gap:10px; margin-top:18px;}
+    .btn{
+      padding:10px 14px;
+      border-radius:12px;
+      border:0;
+      font-weight:700;
+      cursor:pointer;
+    }
+    .btn.primary{background:var(--accent); color:white;}
+    .btn.ghost{background:transparent; border:1px solid #e6efe9; color:var(--accent);}
+
+    /* Services */
+    .services{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+      margin:22px 0;
+    }
+    .service{
+      padding:14px;
+      border-radius:12px;
+      background:linear-gradient(180deg, white, #fbfffe);
+      border:1px solid #f0f6f3;
+    }
+    .service h4{margin:10px 0 6px 0;}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Pricing */
+    .pricing{
+      display:flex;
+      gap:16px;
+      align-items:flex-start;
+      margin:22px 0;
+    }
+    .price-card{
+      flex:1;
+      padding:16px;
+      border-radius:12px;
+      background:linear-gradient(180deg,#ffffff,#fbfffc);
+      border:1px solid #ecf6f1;
+    }
+    .price {font-size:22px;font-weight:800;color:var(--accent); margin:6px 0}
+    ul.features{padding-left:18px;color:var(--muted); margin:8px 0 12px 0}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* Testimonials + FAQ */
+    .two-col{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0;}
+    .testimonial{padding:14px;border-radius:12px;background:#fff; box-shadow:var(--shadow)}
+    .stars{color:#f59e0b; margin-bottom:8px;}
+
+    /* Contact */
+    .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0;}
+    form label{display:block; font-weight:600; margin-bottom:6px}
+    input, textarea{
+      width:100%; padding:10px; border-radius:10px; border:1px solid #e6eef0;
+      font-size:14px; resize:vertical;
+    }
+    .note{font-size:13px;color:var(--muted); margin-top:8px}
+
+    /* Footer */
+    footer{margin-top:28px; color:var(--muted); display:flex; justify-content:space-between; align-items:center; gap:12px}
+    footer a{color:inherit; text-decoration:none; font-weight:700}
+
+    /* Responsive */
+    @media (max-width:940px){
+      .hero{grid-template-columns:1fr; padding-bottom:6px}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .two-col{grid-template-columns:1fr}
+      .pricing{flex-direction:column}
+      .contact-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      nav{display:none}
+      body{padding:18px 12px}
+      .logo{width:48px;height:48px}
+    }
+
+    /* Tiny utilities */
+    .muted{color:var(--muted)}
+    .center{text-align:center}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f3fff8;color:var(--accent-2);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <!-- Header -->
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">BW</div>
+        <div>
+          <div style="font-weight:800">BrightWave Cleaning</div>
+          <div class="muted" style="font-size:13px">Trusted local cleaners • Since 2022</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a class="cta" href="#contact">Book Now</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="card">
+        <h1 class="h1">Fast, reliable cleaning for homes & businesses</h1>
+        <p class="lead">BrightWave Cleaning provides friendly, insured cleaning teams for deep cleans, regular maintenance, move-in/move-out, carpet & upholstery cleaning, sanitization and one-off jobs. Fully equipped; eco-friendly options available.</p>
+
+        <div class="kpis" aria-hidden="true">
+          <div class="kpi">4.9 ★ (200+ reviews)</div>
+          <div class="kpi">Same-week bookings</div>
+          <div class="kpi">Insured teams</div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" onclick="scrollToSection('contact')">Get a free estimate</button>
+          <a class="btn ghost" href="#services" role="button">See services</a>
+        </div>
+
+        <p class="note">Call or WhatsApp: <strong>+91-XXXXXXXXXX</strong></p>
+      </div>
+
+      <!-- Quick booking card -->
+      <aside class="card" aria-labelledby="quick-book">
+        <h3 id="quick-book" style="margin:0 0 8px 0">Quick Booking</h3>
+        <p class="muted" style="margin:0 0 12px 0">Tell us what you need and we'll confirm availability.</p>
+
+        <form id="quickForm" onsubmit="handleQuickBooking(event)">
+          <label for="q-name">Name</label>
+          <input id="q-name" name="name" required placeholder="Your name" />
+
+          <label for="q-service" style="margin-top:10px">Service</label>
+          <select id="q-service" name="service" required style="padding:10px;border-radius:10px;border:1px solid #e6eef0">
+            <option value="">Choose a service</option>
+            <option>Deep cleaning</option>
+            <option>Regular cleaning (weekly/biweekly)</option>
+            <option>Move-out / Move-in</option>
+            <option>Carpet / Upholstery</option>
+            <option>Office / Commercial</option>
+          </select>
+
+          <label for="q-date" style="margin-top:10px">Preferred date</label>
+          <input id="q-date" name="date" type="date" />
+
+          <div style="display:flex;gap:8px;margin-top:12px">
+            <button class="btn primary" type="submit">Request estimate</button>
+            <button class="btn" type="button" onclick="location.href='mailto:hello@brightwave.example?subject=Booking%20request'">Email us</button>
+          </div>
+
+          <p class="small muted" style="margin-top:10px">We reply within 24 hours. For urgent requests call: +91-XXXXXXXXXX</p>
+        </form>
+      </aside>
+    </section>
+
+    <!-- Services -->
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading" style="margin:18px 0 8px 0">Our Services</h2>
+      <p class="muted" style="margin:0 0 12px 0">Custom packages available. All cleaning supplies provided — eco-friendly on request.</p>
+
+      <div class="services" role="list">
+        <article class="service" role="listitem">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" style="display:block"><rect x="3" y="3" width="18" height="12" rx="2" fill="#e8fff5"/><path d="M3 15h18v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3z" fill="#d6fbeb"/></svg>
+          <h4>Deep Cleaning</h4>
+          <p>Detailed top-to-bottom cleaning: kitchens, bathrooms, living areas, dusting, degreasing, and sanitization.</p>
+        </article>
+
+        <article class="service" role="listitem">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="5" fill="#e8fff5"/><path d="M4 21c1-4 5-6 8-6s7 2 8 6" fill="#d6fbeb"/></svg>
+          <h4>Regular / Maintenance</h4>
+          <p>Weekly, biweekly or monthly plans for busy households and offices. Flexible scheduling.</p>
+        </article>
+
+        <article class="service" role="listitem">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="10" rx="2" fill="#e8fff5"/><path d="M8 13v6" stroke="#d6fbeb" stroke-width="2"/></svg>
+          <h4>Move-in / Move-out</h4>
+          <p>Full cleaning to prepare properties for handover—kitchens, appliances, cupboards, bathrooms, and floors.</p>
+        </article>
+
+        <article class="service" role="listitem">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="18" rx="3" fill="#e8fff5"/><path d="M7 9h10M7 13h6" stroke="#d6fbeb" stroke-width="1.6"/></svg>
+          <h4>Office & Commercial</h4>
+          <p>Flexible hours, contract cleaning, and one-off deep clean for commercial spaces of all sizes.</p>
+        </article>
+
+        <article class="service" role="listitem">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="9" rx="8" ry="5" fill="#e8fff5"/><path d="M4 15c2 4 6 6 8 6s6-2 8-6" fill="#d6fbeb"/></svg>
+          <h4>Carpet & Upholstery</h4>
+          <p>Hot-water extraction, stain treatment, and odor removal for carpets, rugs and soft furnishings.</p>
+        </article>
+
+        <article class="service" role="listitem">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M7 21V7" stroke="#d6fbeb" stroke-width="2"/><circle cx="17" cy="17" r="3" fill="#e8fff5"/></svg>
+          <h4>Sanitization & COVID-19 Cleaning</h4>
+          <p>Hospital-grade disinfectants and targeted sanitization for high-touch areas and workplaces.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <h2 style="margin:6px 0 8px 0">Simple Pricing</h2>
+      <p class="muted" style="margin:0 0 12px 0">Prices shown are starting estimates. Final quotes depend on property size and scope.</p>
+
+      <div class="pricing">
+        <div class="price-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">Standard Clean</div>
+              <div class="small muted">2 hours • 1-2 rooms</div>
+            </div>
+            <div class="price">₹699</div>
+          </div>
+          <ul class="features">
+            <li>Dusting, vacuuming, mopping</li>
+            <li>Bathroom & kitchen wipe-down</li>
+            <li>Supplies included</li>
+          </ul>
+          <div class="small muted">Add-ons: oven cleaning ₹199 | inside-fridge ₹249</div>
+        </div>
+
+        <div class="price-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">Deep Clean</div>
+              <div class="small muted">3–5 hours • full home</div>
+            </div>
+            <div class="price">₹1,999</div>
+          </div>
+          <ul class="features">
+            <li>All corners & baseboards</li>
+            <li>Appliance degrease</li>
+            <li>Stain treatments</li>
+          </ul>
+          <div class="small muted">Travel & GST as applicable</div>
+        </div>
+
+        <div class="price-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">Move-out / End of Tenancy</div>
+              <div class="small muted">Custom quote • per property</div>
+            </div>
+            <div class="price">From ₹3,499</div>
+          </div>
+          <ul class="features">
+            <li>Full clean + trustworthy checklist</li>
+            <li>Wall spot cleaning</li>
+            <li>Cabinet, oven & fridge options</li>
+          </ul>
+          <div class="small muted">Contact for a free walkthrough quote</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials + FAQ -->
+    <section aria-labelledby="social-proof">
+      <h2 id="social-proof" style="margin:12px 0 8px 0">What clients say</h2>
+      <div class="two-col">
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <div style="font-weight:700">"Excellent job — very thorough and punctual. My apartment looks new."</div>
+          <div class="muted small" style="margin-top:8px">— Priya, Mumbai</div>
+        </div>
+
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <div style="font-weight:700">"Flexible scheduling for our office and professional teams every time."</div>
+          <div class="muted small" style="margin-top:8px">— Ankit, Bengaluru</div>
+        </div>
+      </div>
+
+      <h3 style="margin:14px 0 8px 0">Frequently Asked</h3>
+      <div class="card" style="margin-bottom:6px">
+        <details open>
+          <summary style="font-weight:700">Do you bring supplies?</summary>
+          <p class="muted" style="margin-top:8px">Yes — our teams bring standard eco-friendly cleaning supplies. Bring specific products if you prefer them used.</p>
+        </details>
+        <details>
+          <summary style="font-weight:700">Are you insured?</summary>
+          <p class="muted" style="margin-top:8px">Yes. Our staff and services are insured for damage and liability.</p>
+        </details>
+        <details>
+          <summary style="font-weight:700">How do I pay?</summary>
+          <p class="muted" style="margin-top:8px">Cash, UPI, bank transfer, or card on-site are accepted. Invoices emailed for business accounts.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" style="margin:12px 0 8px 0">Get a free estimate</h2>
+      <p class="muted" style="margin:0 0 12px 0">Fill the form or call/WhatsApp — we typically reply inside 24 hours.</p>
+
+      <div class="contact-grid">
+        <div class="card" style="padding:18px">
+          <form id="contactForm" onsubmit="handleContact(event)">
+            <label for="name">Full name</label>
+            <input id="name" name="name" required placeholder="Your full name" />
+
+            <label for="email" style="margin-top:10px">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+            <label for="phone" style="margin-top:10px">Phone (WhatsApp preferred)</label>
+            <input id="phone" name="phone" placeholder="+91-XXXXXXXXXX" />
+
+            <label for="message" style="margin-top:10px">Message / address / service details</label>
+            <textarea id="message" name="message" rows="5" placeholder="E.g., 2BHK, 2 bathrooms, balcony — deep clean"></textarea>
+
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button type="submit" class="btn primary">Send request</button>
+              <button type="button" class="btn" onclick="location.href='tel:+91XXXXXXXXXX'">Call us</button>
+            </div>
+
+            <p class="note">By sending you agree to be contacted about your service request. We respect your privacy.</p>
+          </form>
+        </div>
+
+        <div class="card" style="padding:18px">
+          <h4 style="margin-top:0">Contact & Location</h4>
+          <p class="muted small" style="margin:6px 0"><strong>Phone / WhatsApp:</strong> +91-XXXXXXXXXX</p>
+          <p class="muted small" style="margin:6px 0"><strong>Email:</strong> hello@brightwave.example</p>
+          <p class="muted small" style="margin:6px 0"><strong>Service area:</strong> Your city & nearby suburbs</p>
+
+          <div style="margin-top:12px">
+            <!-- Replace src with your Google Maps embed link (iframe) or remove if not desired -->
+            <div style="width:100%;height:200px;border-radius:10px;overflow:hidden;border:1px solid #edf7f2">
+              <iframe
+                title="Map"
+                width="100%" height="100%"
+                frameborder="0"
+                style="border:0"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019!2d72.000!3d19.000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDAwJzAwLjAiTiA3MsKwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v0000000000000"
+                allowfullscreen="" aria-hidden="false"></iframe>
+            </div>
+            <p class="small muted" style="margin-top:8px">Edit the iframe src to your exact location or remove this map if you prefer not to show it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="muted small">© <span id="year"></span> BrightWave Cleaning — All rights reserved</div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <a href="#" title="Privacy">Privacy</a>
+        <a href="#" title="Terms">Terms</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Replace these default contact fields with your real info
+    const BUSINESS = {
+      name: "BrightWave Cleaning",
+      phone: "+91-XXXXXXXXXX",
+      email: "hello@brightwave.example",
+      url: location.origin + location.pathname
+    };
+
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll helper
+    function scrollToSection(id){
+      const el = document.getElementById(id);
+      if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+
+    // Quick booking: open mailto with prefilled content (simple) — user can replace with server endpoint
+    function handleQuickBooking(e){
+      e.preventDefault();
+      const name = document.getElementById('q-name').value || '—';
+      const service = document.getElementById('q-service').value || 'General cleaning';
+      const date = document.getElementById('q-date').value || 'Any';
+      const subject = encodeURIComponent(`Quick booking request: ${service}`);
+      const body = encodeURIComponent(`Name: ${name}%0AService: ${service}%0APreferred date: ${date}%0AFrom website: ${BUSINESS.url}`);
+      window.location.href = `mailto:${BUSINESS.email}?subject=${subject}&body=${body}`;
+    }
+
+    // Contact form handler: basic validation + mailto fallback
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if(!name || !email){
+        alert('Please enter your name and email.');
+        return;
+      }
+
+      const subject = encodeURIComponent(`Service request from ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}\n\nFrom: ${BUSINESS.url}`
+      );
+
+      // Try to open a mail client with prefilled message.
+      window.location.href = `mailto:${BUSINESS.email}?subject=${subject}&body=${body}`;
+    }
+
+    // Small accessibility tweak: focus first input on load
+    window.addEventListener('load', () => {
+      const firstInput = document.querySelector('input');
+      if(firstInput) firstInput.setAttribute('autocomplete','on');
+    });
+
+    // NOTE: For production you should replace the mailto handlers with a backend endpoint
+    // that sends an email and stores requests (or integrate with a service like Formspree).
+  </script>
+</body>
+</html>
